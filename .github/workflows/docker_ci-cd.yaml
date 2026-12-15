@@ -17,6 +17,9 @@ jobs:
 
     steps:
 
+      - name: Configure Git for SHA-256 repository
+        run: git config --global init.defaultObjectFormat sha256
+
       - name: Checkout Code
         uses: actions/checkout@v4
 
